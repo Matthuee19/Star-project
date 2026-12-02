@@ -1,5 +1,6 @@
 This is the Starbie project bout wit ha diffrent PCB design and my take on the code. I didn't have any KI Cad experince before this so it was a great learning oppurtunity.
-<img width="656" height="637" alt="image" src="https://github.com/user-attachments/assets/f8ff86b7-3718-4f15-acb0-3a92adfdf53e" />
+<img width="691" height="750" alt="Final photo starbie" src="https://github.com/user-attachments/assets/00ba66b1-b23e-4aa8-b23f-abe7aef728d2" />
+
 
 
 The controls for my Starbie are built around two buttons and the MPU6050 motion sensor. Button 1 opens and confirms selections in the radial menu, while Button 2 switches between the pet screen and the stats screen. When the menu is open, tilting the device moves the selection cursor between the four options. The pet can also react to motion detected by the MPU6050, allowing shake interactions and menu navigation through physical movement rather than traditional directional buttons.
